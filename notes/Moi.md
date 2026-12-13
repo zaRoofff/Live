@@ -11,5 +11,6 @@
 - [[Contenu et videos]]
 
 ## Autres notes
+- [[Memoire et Claude]]
 - [[Idees]]
 - [[Journal]]
