@@ -25,3 +25,24 @@ Comptes : TikTok gtavicecliptv, YouTube viceclips.
 - Refaire des sujets patchs / bugs pour YouTube.
 - Tester un appel à s'abonner sur TikTok (peu d'abonnés).
 - Revérifier les vidéos du 18-19 déc dans 1-2 jours (trop récentes pour juger).
+
+## Vidéo « Rockstar a supprimé 2 bugs de GTA 6 » (programmée)
+- Programmée TikTok (@gtavicecliptv) + YouTube (viceclips) le **lundi 21 déc 2026 à 13h00**.
+- 2 faits : la vue 1re personne avec le téléphone (corrigée le 30 nov) et le bug d'argent infini (supprimé le 8 déc). Pas de « courses » : aucune source trouvée.
+- Format débat 13h, avec boucle (la fin se raccorde au début).
+- Fichiers dans D:\ViceClips\projets\deb11_bugs.
+
+**Plan semaine 2 (à partir du lun. 21 déc)**
+- Remplacer « Commente OUI ou NON » par une phrase qui divise ou une question perso (ex. « Ta note sur 10 ? »).
+- Poster et épingler moi-même un 1er commentaire sous chaque vidéo.
+- Comparer vues / likes / commentaires avec la semaine 1.
+
+## 5 vidéos programmées (TikTok + YouTube, 21 au 23 déc. 2026)
+- Lun 21 à 20h : « Les 6 régions de GTA 6 » (info)
+- Mar 22 à 13h : « Lucia est meilleure que Jason » (débat)
+- Mar 22 à 20h : « Vice City, c'est Miami » (info)
+- Mer 23 à 13h : « GTA 6 sort sans PC : une erreur ? » (débat)
+- Mer 23 à 20h : « Les animaux de GTA 6 » (info)
+- L'idée du chien en jet-ski « Loosy » a été abandonnée (aucune source fiable, pas d'images). Remplacée par les animaux.
+- Semaine 2 : poster et épingler soi-même un 1er commentaire sur les vidéos de 13h.
+- Le son des vidéos n'a pas été écouté avant programmation.
