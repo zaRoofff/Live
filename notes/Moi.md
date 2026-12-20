@@ -9,6 +9,7 @@
 - [[Lives TikTok]]
 - [[Jeu Roblox]]
 - [[Contenu et videos]]
+- [[Cascado]]
 
 ## Autres notes
 - [[Memoire et Claude]]
