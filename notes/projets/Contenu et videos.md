@@ -5,6 +5,7 @@ Idées de vidéos, montage, réseaux sociaux. Détails à compléter.
 
 ## Comptes
 - [[Compte IA Astuce IA]]
+- [[Et si t'avais 1M]]
 
 ## Stats Vice Clips (20 nov → 20 déc 2026)
 Comptes : TikTok gtavicecliptv, YouTube viceclips.
@@ -46,3 +47,16 @@ Comptes : TikTok gtavicecliptv, YouTube viceclips.
 - L'idée du chien en jet-ski « Loosy » a été abandonnée (aucune source fiable, pas d'images). Remplacée par les animaux.
 - Semaine 2 : poster et épingler soi-même un 1er commentaire sur les vidéos de 13h.
 - Le son des vidéos n'a pas été écouté avant programmation.
+
+## Stats du 22 déc. 2026 (semaine 2) et pistes à tester
+**TikTok (viceclips)** : toujours bloqué entre ~650 et ~880 vues par vidéo. Meilleure : « 2 bugs supprimés » (878 vues, 37 j'aime, 3 commentaires = les premiers commentaires depuis le début). Silent Hill = 801 vues et 57 j'aime (le plus de j'aime). Régions 653, Lucia 688.
+**YouTube** : les meilleures sont les vidéos « Rockstar / patchs / police » du 18-19 déc : 3 patchs en 3 semaines 4 256 vues, courses supprimées 3 159, police cassée 2 208. Easter eggs (Dexter, Silent Hill, Red Dead) ~1 000 à 1 270. Régions 1 456 en 1 jour. 0 commentaire sur YouTube.
+**Ce qu'on a compris**
+- Les sujets « actualité Rockstar / état du jeu » marchent 2 à 4 fois mieux sur YouTube que les easter eggs.
+- Les commentaires sont venus avec une QUESTION à 2 camps (« Ils ont eu raison ? »), pas avec « Point. » (0 commentaire sur Dexter, Silent Hill, Lucia).
+**À modifier / tester (1 seul changement par semaine)**
+1. Semaine 2 (en cours) : garder la phrase qui divise mais finir par une vraie question « oui / non » (« Ils ont eu raison ? »).
+2. Faire plus de vidéos « Rockstar a supprimé / patch / bug / police » (YouTube les aime).
+3. Regarder la rétention dans TikTok Studio (à quelle seconde les gens partent) pour savoir si l'accroche tient.
+4. Semaine 3 (à partir du 28 déc.) : test de la vraie voix de Steven sur 1-2 vidéos.
+5. Répondre vite aux commentaires (ex. Ghostoni) et épingler un 1er commentaire sur les vidéos de 13h.
